@@ -1,4 +1,4 @@
-const nums = [12, 25, 37, 29];
+// const nums = [12, 25, 37, 29];
 const friends = [
     {name: 'Rashed', money: 12},
     {name: 'Kashed', money: 25},
